@@ -1,11 +1,11 @@
 {
-  "last_review_timestamp": "2026-11-16T18:15:46Z",
-  "last_update_timestamp": "2026-11-16T18:15:46Z",
+  "last_review_timestamp": "2026-12-02T05:37:43Z",
+  "last_update_timestamp": "2026-12-02T05:37:43Z",
   "last_review_success": true,
   "featured_repos": [
     "amazon-ml-challenge-2026-entity-resolution",
-    "AgentReroute",
     "proxy-dating",
+    "AgentReroute",
     "Tiktok_CodeJam_Hack_Track1",
     "AutoDiagnoseAI",
     "veritas"
@@ -745,6 +745,41 @@
         "has_ci_dir": true,
         "total_files": 42
       }
+    },
+    "EpistemicLLM-": {
+      "latest_commit_sha": "c716c920dc56d00424cdc2f2c5ff007f5fe2caf1",
+      "readme_length": 1239,
+      "has_tests": false,
+      "has_ci": false,
+      "release_count": 0,
+      "total_code_bytes": 847190,
+      "language_count": 3,
+      "readme_signals": {
+        "has_metrics": false,
+        "metric_count": 0,
+        "has_quality_comparison": false,
+        "quality_comparison_count": 0,
+        "has_competition": false,
+        "architecture_depth": 1,
+        "tech_sophistication": 2,
+        "has_live_demo": false,
+        "has_scale_numbers": false,
+        "has_images": false,
+        "section_count": 2,
+        "list_item_count": 3,
+        "code_block_count": 0,
+        "has_table": false
+      },
+      "structure": {
+        "max_depth": 5,
+        "dir_count": 112,
+        "config_variety": 1,
+        "has_src_structure": false,
+        "has_test_dir": false,
+        "has_docs_dir": false,
+        "has_ci_dir": false,
+        "total_files": 782
+      }
     }
   },
   "review_history": [
@@ -785,6 +820,21 @@
         "amazon-ml-challenge-2026-entity-resolution",
         "AgentReroute",
         "proxy-dating",
+        "Tiktok_CodeJam_Hack_Track1",
+        "AutoDiagnoseAI",
+        "veritas"
+      ],
+      "top_scores": {},
+      "changes_applied": true,
+      "errors": []
+    },
+    {
+      "timestamp": "2026-12-02T05:37:43Z",
+      "repos_examined": 23,
+      "featured": [
+        "amazon-ml-challenge-2026-entity-resolution",
+        "proxy-dating",
+        "AgentReroute",
         "Tiktok_CodeJam_Hack_Track1",
         "AutoDiagnoseAI",
         "veritas"

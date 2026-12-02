@@ -71,22 +71,22 @@ Entity resolution at scale: 12.5M noisy records, 8 Indic scripts, Top-500 at Ama
 </td>
 <td width="50%" valign="top">
 
-#### [AgentReroute](https://github.com/princechoudhary16/AgentReroute)
-A causal recovery framework for multi-agent workflows that identifies the root cause of failures and selectively re-executes only the affected agents instead of restarting the entire workflow.
-
-`Python`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 #### [proxy-dating](https://github.com/princechoudhary16/proxy-dating)
 Multi-agent AI dating system — agents read profiles, date each other, and rank compatibility
 
 `JavaScript` `CSS` `HTML`
 
 [Live Demo →](https://proxy-dating.onrender.com)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [AgentReroute](https://github.com/princechoudhary16/AgentReroute)
+A causal recovery framework for multi-agent workflows that identifies the root cause of failures and selectively re-executes only the affected agents instead of restarting the entire workflow.
+
+`Python`
 
 </td>
 <td width="50%" valign="top">
